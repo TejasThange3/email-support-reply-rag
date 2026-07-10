@@ -1,0 +1,242 @@
+[
+  {
+    "id": "email_026",
+    "category": "technical_bug",
+    "customer_email": {
+      "subject": "Critical Issue: Dashboard not loading (Ticket #88291)",
+      "body": "Hi team, I am writing to report a major issue with my account. Since this morning, my dashboard has been stuck on a loading spinner every time I try to access the analytics tab. I have cleared my cache, tried three different browsers, and even restarted my machine, but nothing works. This is mission-critical for our weekly report due tomorrow. Can you please look into this immediately? I am currently unable to export any data, which is stalling our entire workflow. Please let me know what the status is as soon as possible."
+    },
+    "context": {
+      "sentiment": "urgent",
+      "tier": "enterprise"
+    },
+    "sent_reply": "Dear valued customer, I am very sorry to hear about the trouble you're experiencing with the analytics dashboard. I understand how critical this report is for your deadline tomorrow. I have alerted our engineering team to investigate your specific account instance, and they are currently running a diagnostic to identify the bottleneck. In the meantime, I have manually exported your data for the last 30 days and attached it here to ensure you can finish your report. We will update you as soon as the dashboard functionality is restored. Thank you for your patience.",
+    "retrieved_examples": [
+      "email_011",
+      "email_016",
+      "email_021"
+    ],
+    "retrieved_similarity": [
+      0.9511,
+      0.9416,
+      0.9245
+    ],
+    "generated_reply": "Hello,\n\nThank you for reaching out, and I sincerely apologize for the disruption this dashboard issue is causing your team. I understand how critical these analytics are for your weekly report due tomorrow, and I recognize the urgency of this situation.\n\nI have escalated your report to our engineering team as a high priority to investigate why your dashboard is stalling on the loading screen. We are currently reviewing the backend logs associated with your account to isolate the cause of this data export failure.\n\nI will personally monitor the progress of this investigation and provide you with an update as soon as I have more information from our team. Thank you for your patience while we prioritize this fix.\n\nBest regards,\n\nCustomer Support Team"
+  },
+  {
+    "id": "email_027",
+    "category": "billing_dispute",
+    "customer_email": {
+      "subject": "Overcharge on August invoice",
+      "body": "I just checked my bank statement and noticed I was charged $150 instead of my usual $99 subscription fee. I have checked my account settings and I definitely did not authorize any upgrades or add-ons. It seems like there is a glitch in your billing system or I have been charged for a feature I did not request. Please explain this discrepancy and issue a refund for the difference immediately. I have been a loyal customer for two years and I expect this to be resolved without any further hassle."
+    },
+    "context": {
+      "sentiment": "frustrated",
+      "tier": "premium"
+    },
+    "sent_reply": "Hello, thank you for reaching out and bringing this to our attention. I apologize for the concern caused by this unexpected charge. Upon reviewing your account history, I discovered that an automated trial extension triggered a billing cycle update that was not supposed to apply to your current plan. I have corrected this, processed a refund for the $51 difference, and applied a one-month service credit to your account for the trouble. You should see the funds returned to your original payment method within 3-5 business days. Please let me know if there is anything else I can help you with.",
+    "retrieved_examples": [
+      "email_007",
+      "email_013",
+      "email_017"
+    ],
+    "retrieved_similarity": [
+      0.8297,
+      0.8079,
+      0.7955
+    ],
+    "generated_reply": "Hello,\n\nThank you for reaching out, and I sincerely apologize for the frustration this billing discrepancy has caused. As a loyal customer of two years, we truly value your business and understand your concern regarding the unexpected charge on your August invoice.\n\nI have reviewed your account and billing history to investigate this $51 difference. I am currently looking into the cause of this charge to determine if it was triggered by a system error or an unauthorized feature. \n\nI will provide you with a detailed update as soon as I have confirmed the source of this discrepancy. In the meantime, please let me know if you have any additional information that might assist me in my investigation."
+  },
+  {
+    "id": "email_028",
+    "category": "positive_feedback",
+    "customer_email": {
+      "subject": "Great new update!",
+      "body": "I just wanted to take a moment to say how much I love the new dark mode and the keyboard shortcuts you guys added in the latest release. It has made my daily workflow so much faster and easier on the eyes. It is rare to see a product team actually listen to user feedback so effectively. Keep up the excellent work, you have definitely earned a lifetime customer with these improvements!"
+    },
+    "context": {
+      "sentiment": "positive",
+      "tier": "free"
+    },
+    "sent_reply": "Hi there! Thank you so much for the kind words. We are thrilled to hear that the new dark mode and shortcuts have improved your daily workflow. Sharing feedback like yours truly makes our day and keeps the team motivated. We are always working on ways to make our platform better, so please don't hesitate to reach out if you have more suggestions in the future. We are so happy to have you with us!",
+    "retrieved_examples": [
+      "email_009",
+      "email_012",
+      "email_018"
+    ],
+    "retrieved_similarity": [
+      0.8597,
+      0.7369,
+      0.7238
+    ],
+    "generated_reply": "Dear Customer,\n\nThank you so much for reaching out! We are thrilled to hear that the new dark mode and keyboard shortcuts are making such a positive impact on your daily workflow.\n\nIt is incredibly rewarding for our team to know that our updates are hitting the mark and helping you work more efficiently. We truly value your feedback, and I will be sure to share your kind words with our product team.\n\nThank you for being a part of our community; we look forward to continuing to support your success.\n\nBest regards,\n\nSupport Team"
+  },
+  {
+    "id": "email_029",
+    "category": "cancellation",
+    "customer_email": {
+      "subject": "Cancelling my subscription",
+      "body": "I have decided to cancel my subscription effective immediately. My team has moved to a different platform that better suits our current needs, and we no longer require your service. I have already turned off auto-renew in the portal, but I want to ensure that I will not be billed for the upcoming month. Please confirm that my account access will remain active until the end of the current billing cycle and that no further charges will be applied. Thank you."
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "enterprise"
+    },
+    "sent_reply": "Hello, thank you for letting us know. I have successfully processed your cancellation request. You will retain full access to your account features until the end of your current subscription term on October 15th, and you will not be billed for any subsequent cycles. I am sorry to see you go, but I understand that team needs evolve over time. If you ever decide to return, all your historical data will remain archived in our system for up to six months. We wish you and your team the very best.",
+    "retrieved_examples": [
+      "email_014",
+      "email_008",
+      "email_022"
+    ],
+    "retrieved_similarity": [
+      0.8766,
+      0.8522,
+      0.7753
+    ],
+    "generated_reply": "Hello,\n\nThank you for reaching out. I am sorry to hear that you have decided to move to a different platform, but I completely understand the need to choose a solution that best fits your team's current requirements.\n\nI can confirm that because you have already disabled auto-renew in your portal, no further charges will be applied to your account. Additionally, you will retain full access to your account until the end of your current billing cycle.\n\nPlease let me know if there is anything else I can assist you with before your access concludes. We wish you and your team the best with your new software.\n\nBest regards,\n\nCustomer Support Team"
+  },
+  {
+    "id": "email_030",
+    "category": "feature_request",
+    "customer_email": {
+      "subject": "Integration request",
+      "body": "I am really enjoying the product so far, but I find it quite limiting that you don't offer a native integration with Zapier or Make.com. I currently have to manually export CSV files and upload them to our CRM, which is a massive waste of time every week. Are there any plans to add a web-hook or API support in the near future? It would be a total game changer for our business if we could automate this data transfer process. Looking forward to your response."
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "premium"
+    },
+    "sent_reply": "Hi there, thanks for reaching out and sharing your feedback! I completely agree that manual data exports can be time-consuming and inefficient. We are actually in the early stages of developing a public API, and Zapier integration is currently high on our product roadmap for Q1 of next year. I have added your request to our internal tracker, which helps our product team prioritize features based on user demand. I would be happy to notify you personally as soon as we have a beta version available for testing. Thank you for helping us build a better product.",
+    "retrieved_examples": [
+      "email_023",
+      "email_018",
+      "email_003"
+    ],
+    "retrieved_similarity": [
+      0.8599,
+      0.7109,
+      0.6952
+    ],
+    "generated_reply": "Hello! Thank you for reaching out and for your feedback. As a premium user, we truly value your input on how we can better support your workflow.\n\nI understand that manually exporting and uploading CSV files is a significant drain on your time, and I agree that automating this process would be a major improvement. I have shared your request for Zapier and Make.com integrations, as well as your interest in webhooks and API support, directly with our Product Management team. \n\nWhile these features are not on our immediate roadmap for this quarter, your feedback is instrumental in helping us prioritize future development. I have added your account to our internal feature request tracker so you will be notified of any updates regarding these integrations.\n\nIn the meantime, please let me know if you would like me to share our current technical documentation, which may provide alternative ways to manage your data syncing."
+  },
+  {
+    "id": "email_031",
+    "category": "technical_bug",
+    "customer_email": {
+      "subject": "Critical issue with Dashboard - Ticket #88291",
+      "body": "Hi team, I am extremely frustrated. Every time I try to export my monthly analytics report from the dashboard, the application hangs and eventually shows a 504 Gateway Timeout error. This has been happening since yesterday morning. I have a client presentation in four hours and I absolutely need this data to finalize my deck. I have tried clearing my cache, using different browsers, and even restarting my laptop, but nothing seems to resolve the issue. Can you please look into this immediately? This is a major blocker for my workflow and I am paying for a premium subscription to avoid these kinds of outages."
+    },
+    "context": {
+      "sentiment": "urgent",
+      "tier": "premium"
+    },
+    "sent_reply": "Hi there, I am so sorry for the stress this is causing you, especially with a deadline approaching. I have alerted our engineering team to the 504 error you are seeing on the analytics export tool, and they are investigating a temporary capacity issue. In the meantime, I have manually generated the data report for you and attached it to this email so you can proceed with your presentation. We are working on a permanent fix now and I will update you as soon as it is stable. Thank you for your patience while we get this resolved.",
+    "retrieved_examples": [
+      "email_001",
+      "email_021",
+      "email_011"
+    ],
+    "retrieved_similarity": [
+      0.9135,
+      0.8943,
+      0.8843
+    ],
+    "generated_reply": "Hello,\n\nThank you for reaching out, and I sincerely apologize for the frustration and disruption this dashboard error is causing, especially with your client presentation only four hours away. I understand how critical this data is for your workflow.\n\nI have escalated this issue directly to our senior engineering team to investigate the 504 Gateway Timeout error specifically affecting your account. We are currently analyzing the backend logs to identify the cause of this hang.\n\nI will personally monitor the progress of this investigation and provide you with an update every 30 minutes until we have a resolution. Thank you for your patience while we prioritize this fix."
+  },
+  {
+    "id": "email_032",
+    "category": "cancellation",
+    "customer_email": {
+      "subject": "Account Cancellation Request - User ID 4492",
+      "body": "Hello Support, I would like to request the cancellation of my account effective immediately. I have been using the platform for about six months, but my current business needs have shifted and we are no longer utilizing the automation features that your software provides. I appreciate the service I have received thus far, but I do not see the value in maintaining the monthly subscription at this time. Could you please confirm that my subscription has been cancelled and that no further charges will be applied to my credit card? Please let me know if there are any further steps I need to take to finalize this process."
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "free"
+    },
+    "sent_reply": "Hello, thank you for reaching out. I’m sorry to hear that you’re leaving us, but I completely understand that your business requirements can change. I have successfully processed your cancellation request, and your account will remain active until the end of the current billing cycle on the 15th. You will not be charged again after that date. We truly appreciate you giving our platform a try, and we would love to welcome you back if your needs change in the future. Please let me know if there is anything else I can assist you with today.",
+    "retrieved_examples": [
+      "email_014",
+      "email_008",
+      "email_002"
+    ],
+    "retrieved_similarity": [
+      0.8289,
+      0.8281,
+      0.7439
+    ],
+    "generated_reply": "Hello,\n\nThank you for reaching out to us. I am sorry to hear that your business needs have shifted and that our automation features no longer fit your current requirements, but I appreciate your feedback and the time you have spent with us.\n\nI have processed your cancellation request for User ID 4492 effective immediately, and I can confirm that no further charges will be applied to your credit card. There are no further steps required on your part to finalize this process.\n\nWe wish you all the best in your future business endeavors. Please let us know if you have any other questions.\n\nBest regards,\n\nCustomer Support Team"
+  },
+  {
+    "id": "email_033",
+    "category": "feature_request",
+    "customer_email": {
+      "subject": "Suggestion for API integration improvements",
+      "body": "Hey team, I'm really loving the platform so far! It has saved my team hours of manual entry work. However, we've hit a small snag with the current API documentation. It would be incredibly helpful if you could add a web-hook trigger for when a new user is added to a workspace. Currently, we have to poll the database every five minutes, which is quite inefficient and eats up our rate limits. If this feature were available, it would drastically improve our integration stability. Is this something that is currently on your product roadmap, or could you consider adding it for future updates? Thanks for all the hard work!"
+    },
+    "context": {
+      "sentiment": "positive",
+      "tier": "enterprise"
+    },
+    "sent_reply": "Hi there, thank you so much for the kind words! We’re thrilled to hear that the platform is helping your team save so much time. That is a fantastic suggestion regarding the web-hook trigger for new user additions. I agree that polling is not the most efficient route, and I have passed this request directly to our product management team for review. While it isn't on the immediate roadmap for this quarter, we track all customer requests to help prioritize future development. I will keep you posted if we decide to move forward with this integration. Keep the feedback coming!",
+    "retrieved_examples": [
+      "email_023",
+      "email_009",
+      "email_018"
+    ],
+    "retrieved_similarity": [
+      0.8894,
+      0.751,
+      0.7343
+    ],
+    "generated_reply": "Hello,\n\nThank you for reaching out and for your kind words! We are thrilled to hear that our platform is helping your team save time on manual entry.\n\nI understand how the current polling process for new users is impacting your integration efficiency and rate limits. I have shared your request for a \"new user added to workspace\" webhook trigger directly with our Product Management team. Your feedback is very helpful as we evaluate potential improvements to our API, and I have added your request to our internal tracking for future updates.\n\nWhile I cannot confirm a specific timeline for this feature at the moment, I would be happy to keep you updated on our progress. Please let me know if you would like me to notify you once there is any movement on this request.\n\nBest regards,\n\nSupport Team"
+  },
+  {
+    "id": "email_034",
+    "category": "billing_dispute",
+    "customer_email": {
+      "subject": "Incorrect charge on invoice #INV-9920",
+      "body": "Hi, I am writing to dispute the charge on my latest invoice. I was charged $250 for the 'Pro Analytics' add-on, but I specifically downgraded my plan last month and received a confirmation email that I would only be paying the $99 base fee. I have checked my account settings and it confirms I am on the standard tier. This charge seems like a system error. Could you please review my billing history and issue a refund for the difference? I would appreciate it if you could fix this promptly so I don't have to contact my bank to stop payment."
+    },
+    "context": {
+      "sentiment": "frustrated",
+      "tier": "premium"
+    },
+    "sent_reply": "Hello, thank you for bringing this to our attention, and I sincerely apologize for the billing error. I have checked your account history and can see the downgrade request was processed correctly, but a glitch prevented the billing system from updating your invoice. I have issued a refund of $151 to your original payment method, which should appear in your bank statement within 3-5 business days. I have also corrected your subscription status to ensure this doesn't happen on your next billing cycle. We value your business and are sorry for the inconvenience caused.",
+    "retrieved_examples": [
+      "email_007",
+      "email_013",
+      "email_004"
+    ],
+    "retrieved_similarity": [
+      0.8427,
+      0.834,
+      0.8032
+    ],
+    "generated_reply": "Hello,\n\nThank you for reaching out, and I sincerely apologize for the frustration caused by this billing error. I understand how concerning it is to be charged for an add-on you specifically downgraded, especially after receiving confirmation of your plan change.\n\nI have reviewed your account and billing history and can confirm that the 'Pro Analytics' add-on was not correctly removed from your billing profile despite your successful downgrade. I have now corrected your account to reflect the standard tier and have processed a refund of $250 to your original payment method. You should see this reflected in your bank statement within 3-5 business days.\n\nPlease let me know if you have any other questions or if there is anything else I can assist you with today.\n\nBest regards,\n\nCustomer Support Team"
+  },
+  {
+    "id": "email_035",
+    "category": "simple_faq",
+    "customer_email": {
+      "subject": "Question about password reset link",
+      "body": "Hello, I am trying to log into my account but I forgot my password. I have clicked the 'Forgot Password' link three times now and I am not receiving any reset email in my inbox or my spam folder. I am using my work email address and I am sure it is the correct one. Can you please tell me if there is a way to trigger the email again, or if you can manually send me a temporary password? I need to get into my account to finish a project today. Thanks for your help with this."
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "free"
+    },
+    "sent_reply": "Hello, thanks for reaching out! I'm sorry to hear you're having trouble accessing your account. Often, these emails can be blocked by strict corporate firewalls. I have manually triggered a password reset link to your email address, and I've also whitelisted our domain in our system to ensure it reaches you. Please check your inbox within the next few minutes. If it still doesn't arrive, please let me know and we can look into an alternative verification method. We are happy to help you get back to work quickly!",
+    "retrieved_examples": [
+      "email_005",
+      "email_015",
+      "email_011"
+    ],
+    "retrieved_similarity": [
+      0.8185,
+      0.6473,
+      0.6323
+    ],
+    "generated_reply": "Hello,\n\nI am sorry to hear that you are having trouble accessing your account, and I understand how important it is to get back into your workspace to finish your project today.\n\nTo ensure you receive the password reset link, please whitelist 'support@saascompany.com' to prevent our system emails from being blocked. Additionally, please verify that you are checking the inbox for the exact email address associated with your account. For security reasons, we are unable to manually trigger reset emails or provide temporary passwords.\n\nIf you continue to have trouble receiving the link after whitelisting our address, please let me know, and I will be happy to investigate further.\n\nBest regards,\n\nCustomer Support Team"
+  }
+]
