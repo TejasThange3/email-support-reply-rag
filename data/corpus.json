@@ -1,0 +1,327 @@
+[
+  {
+    "id": "email_001",
+    "category": "technical_bug",
+    "customer_email": {
+      "subject": "Critical error on dashboard (Ticket #88291)",
+      "body": "Hi team, I am writing to report a major issue with our account dashboard. Every time I attempt to export the monthly analytics report, the page freezes and displays a '500 Internal Server Error' message. We have a board meeting tomorrow morning and this report is essential for our presentation. I have tried clearing my browser cache and using different browsers, but the issue persists. Please investigate this immediately as our workflow is currently blocked. Looking forward to your prompt resolution."
+    },
+    "context": {
+      "sentiment": "urgent",
+      "tier": "enterprise"
+    },
+    "sent_reply": "Hi there, thank you for reaching out and I apologize for the stress this has caused before your meeting. I have escalated Ticket #88291 to our senior engineering team, who are currently investigating the backend logs associated with your account. We expect to have a fix deployed within the next two hours. In the meantime, I have manually generated the analytics report you need and attached it to this email. I will notify you the moment the dashboard is fully functional again. Thank you for your patience."
+  },
+  {
+    "id": "email_002",
+    "category": "refund_request",
+    "customer_email": {
+      "subject": "Requesting a refund for accidental renewal",
+      "body": "Hello, I was surprised to see a charge of $199.00 on my credit card statement this morning. I had intended to cancel my subscription before the renewal date, but I forgot to toggle the setting in the dashboard. I have not used the platform at all since the renewal date last week. Given that I have not logged in, could you please issue a refund for this transaction? I would appreciate it if you could assist me with this as soon as possible. Thank you for your time."
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "free"
+    },
+    "sent_reply": "Hello, thank you for contacting us. I understand that accidental renewals can be frustrating, and I would be happy to assist you with this today. Since you have not utilized the services since your renewal date, I have processed a full refund of $199.00 to your original payment method. Please note that it typically takes 5-10 business days for the funds to appear in your account depending on your bank. Your subscription has been successfully canceled as of now. Please let us know if you have any other questions."
+  },
+  {
+    "id": "email_003",
+    "category": "feature_request",
+    "customer_email": {
+      "subject": "Feature request: Dark mode support",
+      "body": "Hi, I love using your platform for my daily project management needs, but I spend about 8 hours a day staring at the screen and the bright white interface is starting to cause eye strain. Do you have any plans to implement a 'Dark Mode' in the near future? It would be a huge quality-of-life improvement for power users like myself. Thanks for all your hard work on the platform so far, keep up the great momentum!"
+    },
+    "context": {
+      "sentiment": "positive",
+      "tier": "premium"
+    },
+    "sent_reply": "Hi there, thank you so much for the kind words and for being a loyal premium user! We hear you loud and clear regarding the eye strain, and I completely agree that a dark mode would be a fantastic addition. I am happy to share that our design team is actually currently drafting the UI specs for a dark theme update. I have added your vote to our internal feature request tracker, which helps our product team prioritize development. We hope to have more news on this in the coming quarter!"
+  },
+  {
+    "id": "email_004",
+    "category": "angry_escalation",
+    "customer_email": {
+      "subject": "UNACCEPTABLE: Repeated billing errors",
+      "body": "This is the third time I am contacting support regarding the same billing discrepancy! You continue to charge me for the 'Pro' tier even though I downgraded to the 'Basic' tier three months ago. I have spoken to two different agents who promised this would be fixed, but the charges keep coming. I am tired of wasting my time on this. If this is not corrected immediately and the overcharges refunded, I will be disputing every single charge with my bank and cancelling my account entirely. Fix this now."
+    },
+    "context": {
+      "sentiment": "frustrated",
+      "tier": "premium"
+    },
+    "sent_reply": "Dear customer, I sincerely apologize for the continued frustration caused by these unresolved billing issues. This is certainly not the experience we want for you. I have personally reviewed your account history and confirmed the error in our billing system that prevented the tier change from sticking. I have corrected your plan to 'Basic' effective immediately and issued a full refund for the three months of overcharges. You should see a confirmation email shortly. I am also applying a credit to your account for your next three months as a token of our apology."
+  },
+  {
+    "id": "email_005",
+    "category": "simple_faq",
+    "customer_email": {
+      "subject": "Question about password resets",
+      "body": "Hey there, I seem to have forgotten my password and I'm not seeing the reset email in my inbox or spam folder. Is there a specific email address I should whitelist, or is there a way to update my password directly from the settings page if I am already logged in on my mobile device? I am currently locked out of my main workstation and need to get back in quickly. Any help would be appreciated."
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "free"
+    },
+    "sent_reply": "Hi! I am happy to help you regain access to your account. First, please ensure you are checking the email address associated with your account, which is the one you are currently emailing from. You may want to whitelist 'support@saascompany.com' to ensure our system emails reach you. Regarding your second question, if you are logged in on your mobile device, you can navigate to Settings > Security > Change Password to update it without needing the reset email. Please let me know if you continue to have trouble receiving the reset link."
+  },
+  {
+    "id": "email_006",
+    "category": "technical_bug",
+    "customer_email": {
+      "subject": "Issue with dashboard visualization - Ticket #88291",
+      "body": "Hi team, I am experiencing a persistent issue with the analytics dashboard. Whenever I try to export my monthly report, the graph renders blank squares instead of the actual data points. I have tried clearing my browser cache and using a different browser, but the problem persists. This is highly disruptive as I have a board meeting tomorrow morning and need these charts finalized by tonight. Is there a server-side bug causing this? Please let me know how to fix this immediately as my team relies on this data for our daily operations."
+    },
+    "context": {
+      "sentiment": "urgent",
+      "tier": "enterprise"
+    },
+    "sent_reply": "Dear Valued Customer, thank you for reaching out and I sincerely apologize for the disruption this dashboard issue is causing your team, especially with your board meeting approaching. I have escalated this report to our engineering team who are currently investigating a potential rendering bug in the latest update. In the meantime, I have manually triggered a report generation for your account and attached the PDF to this email. Our team will notify you the moment the dashboard fix is deployed. Please let me know if you need any additional reports extracted today. Best regards, Support Team."
+  },
+  {
+    "id": "email_007",
+    "category": "billing_dispute",
+    "customer_email": {
+      "subject": "Overcharge on invoice #INV-5502",
+      "body": "Hello, I am looking at my recent invoice #INV-5502 and noticed that I was charged for 10 user seats instead of the 5 seats I actually have active on my account. I was under the impression that my subscription was downgraded last month, but it seems that change did not reflect in the billing system. This extra charge is quite significant for our small startup budget. I would appreciate it if you could verify my seat count and issue a credit to my account for the overage charged this month. Thank you for your assistance."
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "premium"
+    },
+    "sent_reply": "Hi there, thank you for bringing this billing discrepancy to our attention. I have reviewed your account history and can confirm that while your subscription tier was updated, the seat count adjustment did not process correctly in our system. I have corrected your account to reflect 5 seats and processed a refund of $150 to your original payment method, which should appear within 3-5 business days. Your next invoice will reflect the correct pricing. Please let me know if you have any other questions regarding your billing. Warm regards, Support Team."
+  },
+  {
+    "id": "email_008",
+    "category": "cancellation",
+    "customer_email": {
+      "subject": "Cancellation of account",
+      "body": "I would like to cancel my subscription effective immediately. I have found the platform to be somewhat difficult to navigate, and the learning curve is steeper than we anticipated for our current staff. We have decided to move to a more simplified solution that fits our immediate needs better. Please confirm that my account has been deactivated and that no further charges will be applied to our credit card on file. I would appreciate a confirmation email once this is finalized. Thanks."
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "free"
+    },
+    "sent_reply": "Hello, thank you for being a part of our community. I am sorry to hear that our platform did not meet your team's expectations, and I appreciate the candid feedback regarding the navigation difficulty. I have processed your cancellation request as of today, and I can confirm there will be no further charges to your account. You will retain access until the end of the current billing cycle. If you change your mind in the future, we would love to welcome you back. We wish you the best of luck with your new software choice. Best, Support Team."
+  },
+  {
+    "id": "email_009",
+    "category": "positive_feedback",
+    "customer_email": {
+      "subject": "Great job on the new integration!",
+      "body": "Just wanted to drop a quick note to say how much my team is enjoying the new Slack integration. It has significantly reduced the amount of time we spend switching between apps to check notifications. The setup process was incredibly smooth, and the documentation provided was very easy to follow. It is rare to see such a seamless rollout from a software company these days, so I wanted to share some praise. Keep up the excellent work, and looking forward to seeing what other features you have in the roadmap."
+    },
+    "context": {
+      "sentiment": "positive",
+      "tier": "premium"
+    },
+    "sent_reply": "Dear Customer, thank you so much for taking the time to share your positive experience! We are thrilled to hear that the Slack integration is helping your team streamline their workflow. It is incredibly rewarding for our development team to hear that the documentation and rollout met your expectations. We are constantly iterating based on feedback like yours, and I will be sure to pass your kind words along to the product team. We appreciate your continued partnership and look forward to supporting your team’s success. Best regards, Support Team."
+  },
+  {
+    "id": "email_010",
+    "category": "angry_escalation",
+    "customer_email": {
+      "subject": "COMPLAINT: Lack of response for 48 hours",
+      "body": "I am extremely frustrated with the lack of communication from your support team. I opened a ticket 48 hours ago regarding my system being completely locked, and I have received nothing but an automated response. This is unacceptable for an enterprise-level customer. We pay for priority support, yet I have seen zero action taken to resolve this. If I do not hear back from a human being within the next hour, I will be reaching out to my account manager to request a full termination of our contract and a refund of our annual fee. This is a total failure of service."
+    },
+    "context": {
+      "sentiment": "frustrated",
+      "tier": "enterprise"
+    },
+    "sent_reply": "Dear Customer, I sincerely apologize for the delay in our response and for the frustration this has caused you and your team. This level of service is absolutely not representative of our standard, especially for our enterprise partners. I have personally taken ownership of your case and have cleared the lock on your account so you can regain access immediately. I am currently reviewing why your previous ticket was delayed to ensure this does not happen again. I would like to schedule a brief call to discuss how we can make this right. Please let me know your availability. Sincerely, Support Management."
+  },
+  {
+    "id": "email_011",
+    "category": "technical_bug",
+    "customer_email": {
+      "subject": "Critical Issue: Dashboard not loading (Ticket #88291)",
+      "body": "Hi there, I’ve been trying to access my analytics dashboard for the past three hours, but the page just hangs on a white screen with a spinning icon. This is severely impacting our team's ability to pull end-of-month reports for our stakeholders. I’ve tried clearing my browser cache and testing on both Chrome and Firefox, but the issue persists. Is there a server-side outage we should know about? We pay for the premium plan expecting high availability, so I would appreciate an immediate update on this. Please let me know what steps I need to take to get this back up and running as soon as possible."
+    },
+    "context": {
+      "sentiment": "frustrated",
+      "tier": "premium"
+    },
+    "sent_reply": "Hello, thank you for reaching out, and I sincerely apologize for the disruption to your workflow today. I understand how critical these end-of-month reports are for your team. I have checked our system status, and while there is no global outage, it appears there is a localized issue affecting your specific workspace configuration. I have escalated this directly to our engineering team to rectify the data sync error. In the meantime, I have temporarily mirrored your data to a secondary dashboard so you can access your reports immediately. I will follow up as soon as the primary fix is deployed."
+  },
+  {
+    "id": "email_012",
+    "category": "feature_request",
+    "customer_email": {
+      "subject": "Feature request: Dark mode for the mobile app",
+      "body": "Hey support team! I absolutely love using the platform; it’s been a game changer for my daily task management. I was wondering if there are any plans to roll out a dark mode for the mobile application? I do a lot of my planning late at night, and the bright white interface is a bit hard on the eyes. It would be an amazing addition to an already great product. Keep up the good work!"
+    },
+    "context": {
+      "sentiment": "positive",
+      "tier": "free"
+    },
+    "sent_reply": "Hi there! Thank you so much for the kind words; we are thrilled to hear that our platform has been such a help to your daily routine. We love receiving feedback like this, and I can confirm that dark mode is currently on our product roadmap for the upcoming quarter. I have added your vote to the request, which helps our developers prioritize its implementation. We don't have a firm release date yet, but please keep an eye on our newsletter for product updates. Thanks again for your support!"
+  },
+  {
+    "id": "email_013",
+    "category": "billing_dispute",
+    "customer_email": {
+      "subject": "Billing discrepancy - Invoice INV-44920",
+      "body": "I am looking at my latest invoice, INV-44920, and I noticed that I was charged for five seats instead of the three that I currently have active. I checked my account settings and verified that only three users are invited to the workspace. This has resulted in an overcharge of $40. Could you please review this transaction and issue a refund for the difference? I have been a loyal customer for over two years and hope this is just a simple system glitch that can be resolved quickly."
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "enterprise"
+    },
+    "sent_reply": "Hello, thank you for bringing this to our attention. I have reviewed your account billing history and confirmed the discrepancy regarding the seat count. It appears a legacy setting triggered an automatic add-on charge that should have been deactivated. I have corrected your billing profile to reflect the correct number of seats and have processed a credit of $40 back to your original payment method. You should see this reflected in your bank statement within 3-5 business days. Please let me know if there is anything else I can assist you with today."
+  },
+  {
+    "id": "email_014",
+    "category": "cancellation",
+    "customer_email": {
+      "subject": "Request to cancel subscription",
+      "body": "I would like to cancel my subscription effective immediately. Due to a recent shift in our company budget, we are no longer able to justify the cost of the subscription. We’ve enjoyed using the tool, but we need to move to a more basic, cost-effective solution for our smaller team. Please confirm that my account will not be charged for the next billing cycle on the 15th. I also want to make sure I have an opportunity to export our existing data before the account is fully deactivated. Thank you for your assistance with this process."
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "premium"
+    },
+    "sent_reply": "Hello, I am sorry to hear you will be leaving us, but I completely understand the need to adjust for budget requirements. I have successfully scheduled your subscription to cancel at the end of the current billing cycle, so you will not be charged on the 15th. Regarding your data, you can export your workspace files as a CSV or PDF via the 'Settings > Data Export' tab at any time before your account closes on that date. If you need any assistance with the export process, please just let me know. We wish you and your team all the best."
+  },
+  {
+    "id": "email_015",
+    "category": "angry_escalation",
+    "customer_email": {
+      "subject": "URGENT: Third time my account has been locked",
+      "body": "This is beyond frustrating. For the third time this month, my account has been locked for 'security verification' despite me entering the correct 2FA code every single time. I am an enterprise client paying a lot of money for this service, and I cannot afford to be locked out of my account during business hours. I demand an explanation as to why this keeps happening and a guarantee that it won't happen again. If this isn't resolved by the end of the day, I will be asking for a full refund for this month and looking into competitor options."
+    },
+    "context": {
+      "sentiment": "urgent",
+      "tier": "enterprise"
+    },
+    "sent_reply": "Hello, I hear your frustration, and I sincerely apologize for the repeated trouble you have experienced accessing your account. This is certainly not the standard of service we aim to provide our enterprise clients. I have investigated your account logs and identified a configuration conflict between our security gateway and your company's VPN that was triggering these false-positive locks. I have whitelisted your corporate IP range to prevent this from recurring. I am also escalating this to our account management team to review your service credit eligibility for this month. Thank you for your patience while we get this sorted."
+  },
+  {
+    "id": "email_016",
+    "category": "technical_bug",
+    "customer_email": {
+      "subject": "Critical Issue: Dashboard not loading (Ticket #88291)",
+      "body": "Hi there, I’ve been trying to access my analytics dashboard for the last three hours, but it just hangs on a white screen. I have a presentation for my board in two hours and I desperately need the data from this account. I’ve tried clearing my cache, using incognito mode, and switching browsers, but nothing is working. This is extremely time-sensitive. Can someone please look into this immediately? My account ID is 4492-AX. Please let me know what is happening, as I am currently unable to perform any work on your platform."
+    },
+    "context": {
+      "sentiment": "urgent",
+      "tier": "enterprise"
+    },
+    "sent_reply": "Hi there, thank you for reaching out and I sincerely apologize for the stress this is causing before your presentation. I have escalated ticket #88291 to our engineering team as a P0 priority. It appears there is a temporary conflict with our latest deployment affecting specific account configurations. I am monitoring this closely and will update you the moment it is resolved. In the meantime, I have attached a cached snapshot of your primary dashboard data to this email so you have materials for your meeting. I will follow up shortly."
+  },
+  {
+    "id": "email_017",
+    "category": "refund_request",
+    "customer_email": {
+      "subject": "Requesting a refund for last month",
+      "body": "Hello, I’m writing to request a refund for my subscription charge on July 15th. I honestly forgot to cancel before the auto-renewal date, and I haven't logged into the software once this month. I’ve been very busy with other projects and didn't realize the billing date had passed until I saw the charge on my credit card statement today. Is there any way you can make an exception and refund that charge? I really like your service, but I just can't afford this payment right now. Please let me know if this is possible."
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "free"
+    },
+    "sent_reply": "Hi, thanks for reaching out. I completely understand that life gets busy and subscriptions can sometimes slip through the cracks. While our terms generally state that renewals are final, I would be happy to make a one-time exception for you today. I have processed a full refund for the July 15th charge, and you should see those funds reflected in your account within 5-10 business days. Your subscription will remain active until the end of the current cycle. If you decide to return later, we would love to have you back."
+  },
+  {
+    "id": "email_018",
+    "category": "feature_request",
+    "customer_email": {
+      "subject": "Feature Request: Dark Mode support",
+      "body": "Hey team, I’ve been using your platform for about six months now and I really love the UI/UX. It’s been a game changer for my team's workflow. However, we spend about 10 hours a day in your tool, and the lack of a 'Dark Mode' is really starting to strain our eyes. Have you considered adding this? I’ve seen a few other users mentioning it on the forums as well. It would be a huge quality-of-life improvement for power users like us. Keep up the great work otherwise!"
+    },
+    "context": {
+      "sentiment": "positive",
+      "tier": "premium"
+    },
+    "sent_reply": "Hello! Thank you so much for the kind words about our platform—it’s fantastic to hear that our tools are making such a positive impact on your team's workflow. I completely agree that Dark Mode is a highly requested and essential feature for power users. I have logged your request with our Product Team and added your account to our 'Feature Update' notification list. We are currently evaluating our roadmap for the next quarter, and your feedback is incredibly helpful in prioritizing this. Thanks for sticking with us!"
+  },
+  {
+    "id": "email_019",
+    "category": "angry_escalation",
+    "customer_email": {
+      "subject": "Extremely disappointed with service",
+      "body": "I am beyond frustrated. This is the third time this month that your service has gone down, and every time I try to talk to support, I get an automated bot response or a generic 'we're working on it' email. My clients are losing faith in my business because I can't deliver the reports I promised. I pay for a premium subscription, yet I’m getting worse service than a free user. If this isn't resolved permanently by the end of the week, I will be canceling my subscription and moving my entire company to a competitor. Fix this now."
+    },
+    "context": {
+      "sentiment": "frustrated",
+      "tier": "premium"
+    },
+    "sent_reply": "I am truly sorry for the frustration and disruption this has caused you and your clients. You are absolutely right to expect better reliability, especially as a premium user. I have personally investigated your recent account logs and escalated this to our Head of Infrastructure to ensure we identify the root cause of these outages. I will provide you with a direct progress report by EOD tomorrow. I’ve also applied a credit for two months of service to your account as an apology. I am committed to making this right."
+  },
+  {
+    "id": "email_020",
+    "category": "simple_faq",
+    "customer_email": {
+      "subject": "How do I change my billing email?",
+      "body": "Hi, I need to update the email address where I receive my invoices. Currently, they are going to my personal email, but I need them sent to our accounting department at billing@company.com so they can process the payments. Can you tell me how to change this in the settings? I’ve looked through the dashboard tabs but couldn't find the specific field for billing-only notifications. Thanks for the help!"
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "free"
+    },
+    "sent_reply": "Hello, thanks for reaching out! You can easily update your billing contact information directly in your account. Please navigate to 'Settings' in the top right corner, then click on the 'Billing & Payments' tab. From there, look for the 'Billing Information' section where you can update the 'Invoice Email' field. Once you hit 'Save Changes,' all future invoices will be automatically sent to the address you've specified. Let me know if you run into any trouble finding that section and I’d be happy to guide you further!"
+  },
+  {
+    "id": "email_021",
+    "category": "technical_bug",
+    "customer_email": {
+      "subject": "Critical error - Dashboard not loading (Ticket #88291)",
+      "body": "Hi there, I have been trying to access my analytics dashboard for the last three hours, but I keep getting a '500 Internal Server Error' message. I have cleared my cache, tried different browsers, and even restarted my router, but nothing seems to work. This is preventing my team from preparing our weekly report for the board meeting tomorrow morning. We are on the premium plan and rely on this data for our operations. Could you please look into this immediately? It is quite urgent as we have a deadline looming. I am expecting a quick resolution to this."
+    },
+    "context": {
+      "sentiment": "urgent",
+      "tier": "premium"
+    },
+    "sent_reply": "Hello, thank you for reaching out, and I sincerely apologize for the disruption this dashboard error is causing your team. I understand how critical these reports are for your board meeting tomorrow. I have alerted our engineering team to the '500 Internal Server Error' specifically affecting your account. We are investigating the backend logs right now to isolate the cause. I will personally monitor the progress and provide you with an update every 30 minutes until this is resolved. Thank you for your patience while we prioritize this fix."
+  },
+  {
+    "id": "email_022",
+    "category": "refund_request",
+    "customer_email": {
+      "subject": "Requesting a refund for last month",
+      "body": "I noticed that I was charged $99 for the Pro subscription on the 15th, even though I intended to cancel my account two weeks ago. I forgot to click the final confirmation button on the settings page, but I haven't logged in or used the software at all since the beginning of the month. Given that I haven't utilized any services, I would appreciate a full refund for this month's billing cycle. Could you please process this and confirm when the funds will return to my card?"
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "free"
+    },
+    "sent_reply": "Hi there, thank you for contacting our billing department. I completely understand your situation and can certainly help look into this for you. While our terms generally state that subscriptions must be cancelled through the portal, as a one-time courtesy, I have processed a full refund for your most recent charge of $99. Please note that it typically takes 5-10 business days for the transaction to reflect in your bank account, depending on your financial institution. Your account has now been successfully closed. We hope to see you back in the future."
+  },
+  {
+    "id": "email_023",
+    "category": "feature_request",
+    "customer_email": {
+      "subject": "Suggestion for API integration",
+      "body": "I love using the platform so far, especially the automation workflows. It has saved my team hours of manual work every week. However, I noticed that we currently lack a native integration with Zapier for custom webhooks. It would be incredibly helpful if we could trigger events directly from your platform into our CRM. Is this something that is currently on your roadmap? If not, are there any workarounds you can suggest for us to achieve this type of data syncing?"
+    },
+    "context": {
+      "sentiment": "positive",
+      "tier": "enterprise"
+    },
+    "sent_reply": "Hello! Thank you so much for the kind words about our automation workflows—it is great to hear that our tool is saving your team time. Regarding your request for a native Zapier integration, I have shared this feedback directly with our Product Management team. While it is not currently on the immediate roadmap for this quarter, we are actively looking into webhook expansion. In the meantime, you can utilize our REST API documentation to build a custom bridge. I am happy to connect you with our developer relations team if you need guidance on that implementation."
+  },
+  {
+    "id": "email_024",
+    "category": "angry_escalation",
+    "customer_email": {
+      "subject": "UNACCEPTABLE service levels",
+      "body": "I am absolutely fed up with the lack of support. I sent three emails last week regarding my account access issues and not a single person has bothered to reply. I am paying for an enterprise-level plan and this level of neglect is frankly insulting. If I don't get a response from a manager within the next two hours, I am going to initiate a chargeback and move my entire company's infrastructure to a competitor. Fix this now."
+    },
+    "context": {
+      "sentiment": "frustrated",
+      "tier": "enterprise"
+    },
+    "sent_reply": "Dear customer, I sincerely apologize for the unacceptable delay in our response and the frustration this has caused you. This is certainly not the level of service you should expect, especially as an enterprise partner. I have escalated this directly to our Support Operations Manager for an immediate review. I am now taking ownership of your ticket and am currently reviewing your account access logs to resolve the block immediately. I will call you at the number on file within the hour to ensure we get this sorted. Thank you for your patience."
+  },
+  {
+    "id": "email_025",
+    "category": "simple_faq",
+    "customer_email": {
+      "subject": "How do I update my payment method?",
+      "body": "Hi, I just got a new company credit card and need to update the billing information associated with my account. I've looked around the dashboard but I'm having trouble finding the 'Billing' tab. Could you point me in the right direction? Also, will this update affect my current invoice cycle or will the next charge just be applied to the new card? Thanks for your help!"
+    },
+    "context": {
+      "sentiment": "neutral",
+      "tier": "premium"
+    },
+    "sent_reply": "Hello, I would be happy to help you with that! To update your payment method, please navigate to 'Settings' in the top right corner, then select 'Billing & Subscription'. From there, you will see a button labeled 'Manage Payment Methods' where you can add your new card. Regarding your second question, updating your card will not affect your current invoice cycle; the new card will simply be used for all future automated payments moving forward. Please let me know if you encounter any issues during this process!"
+  }
+]
